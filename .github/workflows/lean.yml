@@ -1,0 +1,53 @@
+name: Lean 4 and exact verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  proof:
+    name: Lean build, axiom audit and kernel replay
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: "false"
+          use-mathlib-cache: "true"
+          use-github-cache: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+      - name: Compile all project modules from source and check theorem axioms
+        run: python3 check.py --lean "$(elan which lean)" --jobs 2 --out .check/ci
+      - name: Replay both theorems with the Lean kernel
+        run: python3 replay.py --lean "$(elan which lean)" --build .check/ci --checker lean
+
+  counts:
+    name: Exact counts, rational bounds and direct enumeration
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 graft.py
+      - run: python3 certificate.py
+      - run: python3 finite.py
+      - run: python3 crosscheck.py
