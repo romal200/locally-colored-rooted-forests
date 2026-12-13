@@ -1,0 +1,105 @@
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Mathlib pin 56a005855ea17e0b0958f73ec801ae140b0a1679
+Fresh build of 37 modules
+PASS KimPark42.Bounds (12.9s)
+'KimPark.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Cycle (17.2s)
+'KimPark.Cycle.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Cycle.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Cycle.exp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Kernel (15.2s)
+PASS KimPark42.Recurrence (2.3s)
+'KimPark.Rec.comparison' depends on axioms: [propext, Quot.sound]
+PASS KimPark42.Poly (16.5s)
+'KimPark.Poly.pack_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Packing (1.9s)
+PASS KimPark42.Contour (17.3s)
+'KimPark.Rect.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Propagation (16.0s)
+'KimPark.Kernel.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Kernel.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Variation (15.6s)
+PASS KimPark42.RootEstimates (20.2s)
+'KimPark.Root.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Near.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Verify (1.9s)
+PASS KimPark42.PackedDigits (12.0s)
+'KimPark.Fast.divisor_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Extract (15.7s)
+'KimPark.Rect.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Producer (3.5s)
+PASS KimPark42.Radial (16.9s)
+'KimPark.Critical.pickUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Exact (16.4s)
+'KimPark.Exact.pack_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Exact.wt_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.PackedMultiply (11.8s)
+'KimPark.Fast.unbounded_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Shore (18.8s)
+'KimPark.Rect.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.PackedProof (11.4s)
+'KimPark.Fast.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Fast.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Selection (21.3s)
+'KimPark.Critical.diffBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Critical.cutEst' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Transfer (24.2s)
+'KimPark.Family.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Seed (46.8s)
+'KimPark.Seed.dyQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Seed.smoothP' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Jet (35.8s)
+'KimPark.Jet.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Limits (39.4s)
+'KimPark.Certified.subcrit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Certified.supercrit' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Rows (215.1s)
+'KimPark.Fast.group0' depends on axioms: [propext]
+'KimPark.Fast.group3' depends on axioms: [propext]
+'KimPark.Fast.group4' depends on axioms: [propext]
+'KimPark.Fast.group5' depends on axioms: [propext]
+'KimPark.Fast.group6' depends on axioms: [propext]
+'KimPark.Fast.group7' depends on axioms: [propext]
+'KimPark.Fast.group8' depends on axioms: [propext]
+PASS KimPark42.FullRange (19.4s)
+'KimPark.Rec.finiteRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Bags (26.8s)
+'KimPark.Bag.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Rational (16.6s)
+'KimPark.Table.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Table.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Table.sharpTable' depends on axioms: [propext]
+PASS KimPark42.Growth (16.8s)
+'KimPark.Growth.forestBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Growth.treeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Sensitivity (17.6s)
+'KimPark.Certified.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Certified.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Taylor (17.8s)
+'KimPark.Certified.sine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Certified.parabola' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Colours (16.2s)
+'KimPark.Tree.cutRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.ForestClass.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Bend (17.9s)
+'KimPark.Certified.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Tail (17.4s)
+'KimPark.Growth.maxPack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Growth.maxWt' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Germs (16.4s)
+'KimPark.Certified.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42.Certify (16.0s)
+'KimPark.Table.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Rec.allDegrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.Rec.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS KimPark42 (28.6s)
+'KimPark.Count.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.conjecture42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KimPark.sharpThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 37 modules and 63 axiom reports in 450.2s
+No reported theorem depends on a nonstandard axiom.

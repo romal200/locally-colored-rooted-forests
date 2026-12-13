@@ -1,0 +1,38 @@
+Exporting KimPark.conjecture42, KimPark.sharpThreshold with their transitive dependencies
+Export size 374136057 bytes, SHA-256 d1cc5075ab755b45addff7919e89a8d4b4d15ac4ec1343f7cac9bff66e07dc93
+Running nanoda_bin
+theorem KimPark.conjecture42 (m : Nat) (hm : LE.le (OfNat.ofNat 3) m) :
+  And
+    (forall (n : Nat),
+    LE.le (OfNat.ofNat 1) n → LT.lt (KimPark.t m n)
+      (HMul.hMul (OfNat.ofNat 3) (KimPark.f m (HSub.hSub n (OfNat.ofNat 1)))))
+    (forall (n : Nat),
+    LE.le (OfNat.ofNat 12) n → LT.lt (HMul.hMul (OfNat.ofNat 2) (KimPark.f m (HSub.hSub n (OfNat.ofNat 1))))
+      (KimPark.t m n)) :=
+  _
+
+theorem KimPark.sharpThreshold :
+  And (Eq (KimPark.f (OfNat.ofNat 3) (OfNat.ofNat 10)) (OfNat.ofNat 17200))
+    (And (Eq (KimPark.t (OfNat.ofNat 3) (OfNat.ofNat 11)) (OfNat.ofNat 34395))
+      (And (Eq (KimPark.f (OfNat.ofNat 3) (OfNat.ofNat 11)) (OfNat.ofNat 61403))
+        (And (Eq (KimPark.t (OfNat.ofNat 3) (OfNat.ofNat 12)) (OfNat.ofNat 123998))
+          (And
+            (Eq (HAdd.hAdd (KimPark.t (OfNat.ofNat 3) (OfNat.ofNat 11)) (OfNat.ofNat 5))
+              (HMul.hMul (OfNat.ofNat 2) (KimPark.f (OfNat.ofNat 3) (OfNat.ofNat 10))))
+            (Eq (KimPark.t (OfNat.ofNat 3) (OfNat.ofNat 12))
+              (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (KimPark.f (OfNat.ofNat 3) (OfNat.ofNat 11)))
+                (OfNat.ofNat 1192))))))) :=
+  _
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 51261 declarations with no errors
+PASS nanoda_bin (298.9s)
+Running leanchecker
+Lean default kernel accepts the solution
+PASS leanchecker (443.5s)
+Finished in 1024.2s

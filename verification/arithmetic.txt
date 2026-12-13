@@ -1,0 +1,54 @@
+Running certificate.py
+PASS mass induction                   1.24305555556 <= 1.25
+PASS large degree multiplier          1.75333364982e-07 <= 1e-06
+PASS large substitution multiplier    1.19209289551e-07 <= 1e-06
+PASS R including tail                 0.0394177270581 <= 0.0395
+PASS theta R including tail           0.0925799879053 <= 0.093
+PASS S including tail                 0.041677917422 <= 0.0418
+PASS theta S including tail           0.102502668519 <= 0.104
+PASS lower R(.243)                    0.037565865546 >= 0.0375
+PASS lower F2(.243)                   0.0672222317789 >= 0.067
+PASS lower F3(.243)                   0.0147760543039 >= 0.014
+PASS lower F2(.238)                   0.0641139353965 >= 0.056
+PASS exp(.55)                         1.73325301787 >= 1.73
+PASS exp(.675)                        1.96403297597 <= 1.965
+PASS G max                            2.73682913426 <= 2.75
+PASS P max                            0.7215 <= 0.73
+PASS P at y = 0                       0.298086108336 <= 0.3
+PASS radial P                         3.411 <= 3.5
+PASS radial Py                        5.96574 <= 6
+PASS angular P                        0.661 <= 0.67
+PASS angular Py                       0.56199 <= 0.67
+PASS Pyy max                          3.97348545 <= 4
+PASS Pyyy max                         14.4147398092 <= 15
+PASS curvature extra                  1.211585778 >= 1.2
+PASS lower G3                         2.06128616667 >= 2
+PASS subcritical test                 0.589045979575 <= 0.59
+PASS left slope                       0.993168039792 <= 1
+PASS right slope                      1.01074873531 >= 1
+PASS tangent exponential              1.8441159449 >= 1.844
+PASS tangent slope                    1.00088876146 >= 1
+PASS tangent margin at .58            0.000606534785408 >= 0.0006
+PASS angular gain                     0.10254 >= 0.09
+PASS cut lower margin                 0.102258064516 >= 0.1
+PASS cut upper margin                 0.936419327731 >= 0.1
+PASS outer decay at 1024              20498678428 >= 12582912000
+PASS decay ratio bound                1.00195407867 <= 1.02
+Running finite.py
+At cap 3 the pairs (f[k], t[k+1]) at k=10,11 are [(17200, 34395), (61403, 123998)]
+PASS 3 through degree 1023, 4.6 s cumulative
+PASS 4 through degree 1023, 8.5 s cumulative
+PASS 5 through degree 1023, 13.7 s cumulative
+PASS 6 through degree 1023, 22.2 s cumulative
+PASS 7 through degree 1023, 26.4 s cumulative
+PASS 8 through degree 1023, 31.0 s cumulative
+PASS 8 to infinity through degree 1023, 31.8 s cumulative
+Running crosscheck.py
+MATCH 3 through 1023 in 3.5 s cumulative
+MATCH 4 through 1023 in 8.0 s cumulative
+MATCH 5 through 1023 in 14.0 s cumulative
+MATCH 6 through 1023 in 21.4 s cumulative
+MATCH 7 through 1023 in 30.0 s cumulative
+MATCH 8 through 1023 in 40.6 s cumulative
+MATCH unlimited through 1023 in 44.9 s cumulative
+PASS 14336 entries agree
