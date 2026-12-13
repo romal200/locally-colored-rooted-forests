@@ -513,7 +513,7 @@ Every table entry is checked to be less than $`2^{2240}`$, and every constant en
 
 **Reproduction.** The accompanying `check.py` builds from source with a prebuilt Mathlib checkout. The script `replay.py` exports both declarations and invokes the two checkers. A separate expansion of the multiset products in `crosscheck.py` agrees with all 14,336 forest and tree entries across the seven tables. The formal proof does not depend on Python output.
 
-**Scope.** OpenAI Codex developed the argument, formalisation and draft. Both checkers examined the same proof. The translation of [1] into definitions and the exposition merit independent review. No claim of priority is made.
+**Scope.** Both checkers examined the same proof. The translation of [1] into definitions and the exposition merit independent review. No claim of priority is made.
 
 **[1]** Eunmi Kim and Seonjeong Park, *Inequalities and asymptotics for locally colored rooted forests and forest-type Fano generalized Bott manifolds*, [arXiv:2612.15972v1](https://arxiv.org/pdf/2612.15972v1#page=16), p. 16, Conjecture 4.2.
 

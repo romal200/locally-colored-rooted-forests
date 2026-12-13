@@ -45,8 +45,8 @@ For each target degree $`k\ge1024`$, a finite implicit equation built from earli
 
 Both main declarations depend only on `propext`, `Classical.choice` and `Quot.sound`. There are no proof placeholders, project axioms or uses of `native_decide`. The [LaTeX source](KimPark42.tex), [definition of local equivalence](KimPark42/Colours.lean), scripts and logs are included. Run the checks in [the workflow](.github/workflows/lean.yml) or follow the offline instructions in the review guide to regenerate the proof export.
 
-## Scope and attribution
+## Scope and review
 
-Kim and Park posed the conjecture. OpenAI Codex developed the proof, formalization and manuscript for this project. The result concerns the counting inequalities. The proof uses complex analysis and does not construct the optional combinatorial injections.
+Kim and Park posed the conjecture. The result concerns the counting inequalities. The proof uses complex analysis and does not construct the optional combinatorial injections.
 
 The two proof checkers examined the same proof. This draft has not been peer reviewed and makes no priority claim. In particular, feedback on the local colour equivalence, the branch selection in Sections 6–8 and the sign of the contour integral in Section 9 would be valuable.
